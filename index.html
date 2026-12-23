@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nguyễn Văn Huy - Giới thiệu</title>
+<style>
+  body{font-family:Arial,sans-serif;background:#f0f7ff;max-width:720px;margin:auto;padding:16px;line-height:1.6;color:#222}
+  h1,h2{color:#0b5ed7}
+  h1{border-bottom:4px solid #0b5ed7;padding-bottom:8px}
+  th{background:#0b5ed7;color:#fff}
+  td{background:#fff}
+  button{background:#0b5ed7;color:#fff;border:0;border-radius:8px}
+  img{width:180px;max-width:100%;border-radius:12px}
+  table{width:100%;border-collapse:collapse}
+  th,td{border:1px solid #bbb;padding:6px;text-align:left}
+  input,textarea,button{width:100%;box-sizing:border-box;padding:8px;margin:4px 0 12px;font:inherit}
+  @media (max-width:480px){ body{font-size:15px} img{display:block;margin:auto} }
+</style>
+</head>
+<body>
+  <h1>Xin chào, mình là Nguyễn Văn Huy</h1>
+  <img src="anh.jpg" alt="Ảnh của Nguyễn Văn Huy" onerror="this.style.display='none'">
+  <p>Mình là sinh viên năm nhất ngành Công nghệ thông tin, Trường Đại học Giao thông Vận tải. Mình là người khá hướng ngoại nhưng cũng hơi rụt rè, và thích học hỏi.</p>
+
+  <h2>Sở thích và mục tiêu</h2>
+  <ul><li>Sở thích: chơi thể thao và chơi game</li><li>Mục tiêu nghề nghiệp: trở thành kỹ sư IT</li></ul>
+
+  <h2>Kỹ năng</h2>
+  <table>
+    <tr><th>Kỹ năng</th><th>Mức độ</th></tr>
+    <tr><td>Word</td><td>Cơ bản</td></tr>
+  </table>
+
+  <p><a href="https://fit.utc.edu.vn">Khoa Công nghệ thông tin</a></p>
+
+  <h2>Liên hệ</h2>
+  <form onsubmit="event.preventDefault(); alert('Đây là biểu mẫu minh hoạ, chưa gửi dữ liệu.');">
+    <label for="ten">Họ tên</label><input id="ten" required>
+    <label for="email">Email</label><input id="email" type="email" required>
+    <label for="nd">Lời nhắn</label><textarea id="nd" rows="4"></textarea>
+    <button type="submit">Gửi</button>
+  </form>
+</body>
+</html>
